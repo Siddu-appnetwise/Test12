@@ -3,4 +3,5 @@
   "validthis": true,
   "-W018": true,
   "-W093": true
+  "-words": true
 }
