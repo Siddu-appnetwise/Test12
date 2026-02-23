@@ -1,0 +1,38 @@
+{
+  "name": "@barchart/portfolio-api-common",
+  "version": "7.1.1",
+  "description": "Common JavaScript code used by Barchart's Portfolio Service",
+  "author": {
+    "name": "Bryan Ingle",
+    "email": "bryan.ingle@barchart.com",
+    "url": "https://www.barchart.com"
+  },
+  "scripts": {
+    "test": "echo \"Error: Please use gulp to run tests\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/barchart/portfolio-api-common.git"
+  },
+  "dependencies": {
+    "@barchart/common-js": "^4.51.0",
+    "@barchart/marketdata-api-js": "^6.2.1",
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.6.2",
+    "babelify": "^10.0.0",
+    "browserify": "^16.5.0",
+    "git-get-status": "^1.0.5",
+    "glob": "^6.0.1",
+    "gulp": "^4.0.2",
+    "gulp-git": "^2.9.0",
+    "gulp-jasmine": "^2.2.1",
+    "gulp-jshint": "^2.1.0",
+    "gulp-prompt": "^1.2.0",
+    "jshint": "^2.10.3",
+    "vinyl-buffer": "^1.0.1",
+    "vinyl-source-stream": "^2.0.0"
+  },
+  "license": "MIT"
+}
